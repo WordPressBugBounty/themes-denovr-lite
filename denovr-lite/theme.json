@@ -1,0 +1,430 @@
+{
+    "$schema": "https://schemas.wp.org/wp/6.2/theme.json",
+    "customTemplates": [
+        {
+            "name": "blank-canvas",
+            "title": "Blank Canvas",
+            "postTypes": [
+                "post",
+                "page"
+            ]
+        },
+        {
+            "name": "full-width-alt",
+            "title": "Full Width Alt",
+            "postTypes": [
+                "post",
+                "page"
+            ]
+        },
+        {
+            "name": "full-width",
+            "title": "Full Width",
+            "postTypes": [
+                "post",
+                "page"
+            ]
+        }
+    ],
+    "settings": {
+        "appearanceTools": true,
+        "color": {
+            "gradients": [],
+            "palette": [
+                {
+                    "slug": "gv-color-primary",
+                    "name": "Primary",
+                    "color": "#121212"
+                },
+                {
+                    "slug": "gv-color-secondary",
+                    "name": "Secondary",
+                    "color": "#ffffff"
+                },
+                {
+                    "slug": "gv-color-text-primary",
+                    "name": "Text Primary",
+                    "color": "#121212"
+                },
+                {
+                    "slug": "gv-color-text-secondary",
+                    "name": "Text Secondary",
+                    "color": "#1212128f"
+                },
+                {
+                    "slug": "gv-color-accent",
+                    "name": "Accent",
+                    "color": "#121212"
+                },
+                {
+                    "slug": "gv-color-accent-hover",
+                    "name": "Accent Hover",
+                    "color": "#ffffff"
+                },
+                {
+                    "slug": "gv-color-background-primary",
+                    "name": "Background Primary",
+                    "color": "#fbfbfb"
+                },
+                {
+                    "slug": "gv-color-background-secondary",
+                    "name": "Background Secondary",
+                    "color": "#f2f3f3"
+                },
+                {
+                    "slug": "gv-color-background-tertiary",
+                    "name": "Background Tertiary",
+                    "color": "#f2f3f3"
+                },
+                {
+                    "slug": "gv-color-border",
+                    "name": "Border",
+                    "color": "#12121229"
+                },
+                {
+                    "slug": "gv-color-border-input",
+                    "name": "Border Input",
+                    "color": "#12121214"
+                },
+                {
+                    "slug": "gv-color-text-placeholder",
+                    "name": "Text Placeholder",
+                    "color": "#12121252"
+                },
+                {
+                    "slug": "gv-color-white",
+                    "name": "White",
+                    "color": "#fbfbfb"
+                },
+                {
+                    "slug": "gv-color-dark-primary",
+                    "name": "Dark Primary",
+                    "color": "#ffffff"
+                },
+                {
+                    "slug": "gv-color-dark-secondary",
+                    "name": "Dark Secondary",
+                    "color": "#1b1b1b"
+                },
+                {
+                    "slug": "gv-color-dark-text-primary",
+                    "name": "Dark Text Primary",
+                    "color": "#ffffff"
+                },
+                {
+                    "slug": "gv-color-dark-text-secondary",
+                    "name": "Dark Text Secondary",
+                    "color": "#fbfbfba3"
+                },
+                {
+                    "slug": "gv-color-dark-accent",
+                    "name": "Dark Accent",
+                    "color": "#ffffff"
+                },
+                {
+                    "slug": "gv-color-dark-accent-hover",
+                    "name": "Dark Accent Hover",
+                    "color": "#ffffff"
+                },
+                {
+                    "slug": "gv-color-dark-background-primary",
+                    "name": "Dark Background Primary",
+                    "color": "#ffffff"
+                },
+                {
+                    "slug": "gv-color-dark-background-secondary",
+                    "name": "Dark Background Secondary",
+                    "color": "#ffffff"
+                },
+                {
+                    "slug": "gv-color-dark-background-tertiary",
+                    "name": "Dark Background Tertiary",
+                    "color": "#ffffff"
+                },
+                {
+                    "slug": "gv-color-dark-border",
+                    "name": "Dark Border",
+                    "color": "#fbfbfb29"
+                },
+                {
+                    "slug": "gv-color-dark-border-input",
+                    "name": "Dark Border Input",
+                    "color": "#fbfbfb14"
+                },
+                {
+                    "slug": "gv-color-dark-text-placeholder",
+                    "name": "Dark Text Placeholder",
+                    "color": "#fbfbfb66"
+                },
+                {
+                    "slug": "gv-color-black",
+                    "name": "Black",
+                    "color": "#000000"
+                },
+                {
+                    "slug": "4-c-9-ygk",
+                    "name": "Transparent",
+                    "color": "#ffffff00"
+                }
+            ]
+        },
+        "custom": {
+            "headings": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--primary)"
+                }
+            }
+        },
+        "layout": {
+            "contentSize": "100vw",
+            "wideSize": "100vw"
+        },
+        "spacing": {
+            "padding": true,
+            "margin": true,
+            "blockGap": true,
+            "units": [
+                "px",
+                "em",
+                "rem",
+                "vh",
+                "vw"
+            ]
+        },
+        "typography": {
+            "customFontSize": true,
+            "fontFamilies": [
+                {
+                    "name": "Geist",
+                    "slug": "geist",
+                    "fontFamily": "Geist, sans-serif",
+                    "fontFace": [
+                        {
+                            "src": "file:./assets/fonts/geist/gyBhhwUxId8gMGYQMKR3pzfaWI_RnOI4mJPby1QNtA.woff2",
+                            "fontWeight": "100",
+                            "fontStyle": "normal",
+                            "fontFamily": "Geist"
+                        },
+                        {
+                            "src": "file:./assets/fonts/geist/gyBhhwUxId8gMGYQMKR3pzfaWI_RHOM4mJPby1QNtA.woff2",
+                            "fontWeight": "200",
+                            "fontStyle": "normal",
+                            "fontFamily": "Geist"
+                        },
+                        {
+                            "src": "file:./assets/fonts/geist/gyBhhwUxId8gMGYQMKR3pzfaWI_RwuM4mJPby1QNtA.woff2",
+                            "fontWeight": "300",
+                            "fontStyle": "normal",
+                            "fontFamily": "Geist"
+                        },
+                        {
+                            "src": "file:./assets/fonts/geist/gyBhhwUxId8gMGYQMKR3pzfaWI_RnOM4mJPby1QNtA.woff2",
+                            "fontWeight": "400",
+                            "fontStyle": "normal",
+                            "fontFamily": "Geist"
+                        },
+                        {
+                            "src": "file:./assets/fonts/geist/gyBhhwUxId8gMGYQMKR3pzfaWI_RruM4mJPby1QNtA.woff2",
+                            "fontWeight": "500",
+                            "fontStyle": "normal",
+                            "fontFamily": "Geist"
+                        },
+                        {
+                            "src": "file:./assets/fonts/geist/gyBhhwUxId8gMGYQMKR3pzfaWI_RQuQ4mJPby1QNtA.woff2",
+                            "fontWeight": "600",
+                            "fontStyle": "normal",
+                            "fontFamily": "Geist"
+                        },
+                        {
+                            "src": "file:./assets/fonts/geist/gyBhhwUxId8gMGYQMKR3pzfaWI_Re-Q4mJPby1QNtA.woff2",
+                            "fontWeight": "700",
+                            "fontStyle": "normal",
+                            "fontFamily": "Geist"
+                        },
+                        {
+                            "src": "file:./assets/fonts/geist/gyBhhwUxId8gMGYQMKR3pzfaWI_RHOQ4mJPby1QNtA.woff2",
+                            "fontWeight": "800",
+                            "fontStyle": "normal",
+                            "fontFamily": "Geist"
+                        },
+                        {
+                            "src": "file:./assets/fonts/geist/gyBhhwUxId8gMGYQMKR3pzfaWI_RNeQ4mJPby1QNtA.woff2",
+                            "fontWeight": "900",
+                            "fontStyle": "normal",
+                            "fontFamily": "Geist"
+                        }
+                    ]
+                }
+            ],
+            "fontSizes": [
+                {
+                    "fluid": {
+                        "min": "0.875rem",
+                        "max": "1rem"
+                    },
+                    "size": "1rem",
+                    "slug": "small",
+                    "name": "Small"
+                },
+                {
+                    "fluid": {
+                        "min": "1rem",
+                        "max": "1.125rem"
+                    },
+                    "size": "1.125rem",
+                    "slug": "medium",
+                    "name": "Medium"
+                },
+                {
+                    "fluid": {
+                        "min": "1.75rem",
+                        "max": "1.875rem"
+                    },
+                    "size": "1.75rem",
+                    "slug": "large",
+                    "name": "Large"
+                },
+                {
+                    "fluid": false,
+                    "size": "2.25rem",
+                    "slug": "extra-large",
+                    "name": "Extra Large"
+                },
+                {
+                    "name": "Massive",
+                    "size": "14vw",
+                    "slug": "massive",
+                    "fluid": true
+                },
+                {
+                    "name": "Giant",
+                    "size": "64px",
+                    "slug": "giant",
+                    "fluid": true
+                },
+                {
+                    "name": "Huge",
+                    "size": "48px",
+                    "slug": "huge",
+                    "fluid": true
+                },
+                {
+                    "name": "Mega",
+                    "size": "32px",
+                    "slug": "mega",
+                    "fluid": true
+                },
+                {
+                    "name": "Jumbo",
+                    "size": "24px",
+                    "slug": "jumbo",
+                    "fluid": true
+                },
+                {
+                    "name": "Largest",
+                    "size": "18px",
+                    "slug": "largest",
+                    "fluid": true
+                },
+                {
+                    "name": "Big",
+                    "size": "16px",
+                    "slug": "big",
+                    "fluid": true
+                },
+                {
+                    "name": "Standard",
+                    "size": "14px",
+                    "slug": "standard",
+                    "fluid": true
+                }
+            ]
+        }
+    },
+    "styles": {
+        "spacing": {
+            "blockGap": "1.2rem"
+        },
+        "blocks": {
+            "core/post-content": {
+                "spacing": {
+                    "margin": {
+                        "top": "0px"
+                    }
+                }
+            },
+            "core/list": {
+                "spacing": {
+                    "padding": {
+                        "right": "0px",
+                        "left": "0px"
+                    },
+                    "margin": {
+                        "right": "0px",
+                        "left": "0px"
+                    }
+                }
+            },
+            "core/archives": {
+                "spacing": {
+                    "padding": {
+                        "right": "0px",
+                        "left": "0px"
+                    },
+                    "margin": {
+                        "right": "0px",
+                        "left": "0px"
+                    }
+                }
+            },
+            "core/categories": {
+                "spacing": {
+                    "padding": {
+                        "right": "0px",
+                        "left": "0px"
+                    }
+                }
+            }
+        },
+        "color": {
+            "background": "var(--wp--preset--color--gv-color-background-primary)",
+            "text": "var(--wp--preset--color--gv-color-text-secondary)"
+        },
+        "elements": {
+            "link": {
+                "color": {
+                    "text": "var(--wp--preset--color--gv-color-text-secondary)"
+                }
+            },
+            "heading": {
+                "color": {
+                    "text": "var(--wp--preset--color--gv-color-text-primary)"
+                },
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--geist)",
+                    "fontStyle": "normal",
+                    "fontWeight": "500",
+                    "lineHeight": "1",
+                    "letterSpacing": "-0.02em"
+                }
+            }
+        },
+        "css": "",
+        "typography": {
+            "fontFamily": "var(--wp--preset--font-family--geist)",
+            "fontStyle": "normal",
+            "fontWeight": "400"
+        }
+    },
+    "templateParts": [
+        {
+            "area": "header",
+            "name": "header"
+        },
+        {
+            "area": "footer",
+            "name": "footer"
+        }
+    ],
+    "version": 2
+}
